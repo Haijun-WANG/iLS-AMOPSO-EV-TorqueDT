@@ -1,0 +1,27 @@
+BoltID,Name,System,Torque_Nm,X,Y,Z
+B01,Rear Tie Rod (L),Rear,58.0,-1350.0,800.0,330
+B02,Rear Tie Rod (R),Rear,58.0,-1350.0,-800.0,330
+B03,Rear Shock Top (L),Rear,58.0,-1230.0,680.0,650
+B04,Rear Shock Top (R),Rear,58.0,-1230.0,-680.0,650
+B05,Rear CtrlArm-FL,Rear,105.0,-1270.0,660.0,250
+B06,Rear CtrlArm-FR,Rear,105.0,-1270.0,-660.0,250
+B07,Rear CtrlArm-RL,Rear,105.0,-1430.0,660.0,250
+B08,Rear CtrlArm-RR,Rear,105.0,-1430.0,-660.0,250
+B09,Front Subframe-FL,Front,49.0,1130.0,620.0,150
+B10,Front Subframe-FR,Front,49.0,1130.0,-620.0,150
+B11,Front Subframe-RL,Front,49.0,930.0,620.0,150
+B12,Front Subframe-RR,Front,49.0,930.0,-620.0,150
+B13,Knuckle (FL),Front,80.0,1350.0,800.0,330
+B14,Knuckle (FR),Front,80.0,1350.0,-800.0,330
+B15,Knuckle (RL proxy),Rear,80.0,-1350.0,800.0,330
+B16,Knuckle (RR proxy),Rear,80.0,-1350.0,-800.0,330
+B17,Front Shock Top (L),Front,25.5,1230.0,680.0,650
+B18,Front Shock Top (R),Front,25.5,1230.0,-680.0,650
+B19,Front Shock Lower (L),Front,25.5,1290.0,740.0,290
+B20,Front Shock Lower (R),Front,25.5,1290.0,-740.0,290
+B21,Stabilizer Link (FL),Front,85.0,1170.0,580.0,360
+B22,Stabilizer Link (FR),Front,85.0,1170.0,-580.0,360
+B23,Stabilizer Link (RL),Rear,85.0,-1170.0,580.0,360
+B24,Stabilizer Link (RR),Rear,85.0,-1170.0,-580.0,360
+B25,Ball Joint (FL),Front,50.0,1310.0,740.0,330
+B26,Ball Joint (FR),Front,50.0,1310.0,-740.0,330
